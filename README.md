@@ -169,8 +169,9 @@ This is a repo that shares a lot of the great links I have collected on how to a
 - **[OpenViking](https://github.com/volcengine/OpenViking)** — *Context database unifying agent memory, knowledge, and skills in a virtual filesystem.*
 - **[Operator Memory](https://github.com/aerovato/operator-memory)** — *Self-improving context engine for coding agents — stores specs, decisions, standards, research, and lessons as Markdown across project and user partitions, so every new session starts knowing what the last one learned. Supports Claude Code, Codex, OpenCode, Pi, and DeepSeek.* ⭐ 406 [TypeScript]
 - **[Stash](https://www.joinstash.ai/)** — *Knowledge bases that give agents structured access to personal and team knowledge.*
-- **[Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)** — *Turn codebases into interactive knowledge graphs for exploration, search, and questions.*
+- **[Trail-Code](https://github.com/trailhq/Trail-Code)** — *One shared memory for every coding agent on your team — gives Claude Code, Cursor, and Codex a map of your code and your team's past decisions so they pick up where you left off. Commits shared learnings to the repo so teammates start from accumulated context.* ⭐ 11.7k [TypeScript]
 - **[TrustGraph](https://github.com/trustgraph-ai/trustgraph)** — *Deterministic context engineering platform that connects open models with ontologies and context graph harnesses to build explainable, reliable agents.* ⭐ 2.5k [Python]
+- **[Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)** — *Turn codebases into interactive knowledge graphs for exploration, search, and questions.*
 
 ## Evaluation & Testing
 
