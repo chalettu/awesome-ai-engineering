@@ -254,6 +254,7 @@ This is a repo that shares a lot of the great links I have collected on how to a
 - **[OpenWorker](https://github.com/andrewyng/openworker)** — *Desktop AI coworker for documents, Slack replies, calendar updates, and inbox triage.*
 - **[PI-Desktop](https://pi-docs.aiuo.net/)** — *Modular desktop workspace for AI agents — projects, sessions, models, plugins, and workflows in one persistent local environment with no mandatory account or relay.* ⭐ ?
 - **[Simple Markdown Editor](https://simplemarkdowneditor.com/)** — *Distraction-free Markdown editor for documentation and notes.*
+- **[Walle](https://github.com/sidharthrajaram/walle)** — *macOS menu bar utility that cleans up after your coding agents — tracks what Claude Code and Codex changed, counts bytes actually written vs file size, and reverts or prunes agent edits. Entirely local, also works as a Claude Code plugin.* ⭐ 484 [Swift]
 
 ## Guides, Research & Reference
 
