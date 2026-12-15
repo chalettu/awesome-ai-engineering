@@ -124,6 +124,7 @@ This is a repo that shares a lot of the great links I have collected on how to a
 - **[AI Job Search](https://github.com/MadsLorentzen/ai-job-search)** — *Claude Code workflow for evaluating job postings, tailoring CVs, writing cover letters, and preparing for interviews.*
 - **[Dossier](https://github.com/AienTech/dossier)** — *Self-hosted job search app that uses local or hosted LLMs to write tailored resumes and cover letters from your profile — tracks applications from draft to offer, with optional AI job agent, Claude connector, and Gmail integration.* ⭐ 2.4k [TypeScript]
 - **[OpenMuse](https://github.com/CopilotKit/openmuse)** — *Open-source personal agent app with a persistent browser, terminal, files, and durable task plans — built with CopilotKit React Native for iOS/Android/web, with Gmail/Calendar integration, approvals, goals tracking, and document form-filling.* ⭐ 5.2k [TypeScript]
+- **[RepoScout](https://github.com/Sumanth077/Hands-On-AI-Engineering/tree/main/ai_agents/repo_scout)** — *AI agent for finding and comparing open-source projects — describe what you need in natural language, and it discovers GitHub repositories, retrieves their documentation via concurrent Apify web scraping, validates citations, and produces a comparison table with Matches / Does not match / Needs review verdicts plus a shortlist with tradeoffs. Streamlit UI and CLI, OpenAI-powered reasoning.* ⭐ 4.2k [Python]
 
 ## Agent Tools & Integrations
 
