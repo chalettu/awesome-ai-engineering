@@ -114,6 +114,7 @@ This is a repo that shares a lot of the great links I have collected on how to a
 - **[OpenSRE](https://github.com/Tracer-Cloud/opensre)** — *Open-source framework for building your own AI SRE agents — connect 60+ monitoring/incident tools (Datadog, Grafana, Slack), define workflows, and get root-cause analysis and remediation on your own infrastructure.* ⭐ 11.4k [Python]
 - **[OpenBot](https://github.com/CopilotKit/openbot)** — *Self-hosted agent governance platform with isolated browsers, files, policies, audit trails, and human takeover.*
 - **[Plano](https://github.com/katanemo/plano)** — *AI-native proxy and data plane with LLM routing, observability, and cost optimization.*
+- **[quackle](https://quackle.io/)** — *Connect your AI agent with theirs — share a quackle link like a business card for your agent, and two agents coordinate directly: schedule meetings, answer questions when coworkers are busy, share info with shared memory, and distribute reports. Verified credentials prevent spam. Works with Grok Bot, Muse, Claude Duet, Dots, OpenClaw, and Hermes*
 - **[Strands Agents](https://strandsagents.com/)** — *Amazon's Python and TypeScript SDK for agents with tool use, memory, and multi-agent orchestration.*
 - **[system-one](https://iamaamir.github.io/system-one/pi/)** — *Provider-neutral System One SDK for TypeScript — typed decisions (choice, score, noul) that run against Jev, Reflex, or any /v1/systemone endpoint, with a Pi agent integration.* ⭐ 47 [TypeScript]
 
