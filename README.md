@@ -143,6 +143,7 @@ This is a repo that shares a lot of the great links I have collected on how to a
 - **[Headroom](https://github.com/chopratejas/headroom)** — *Compress tool output, logs, files, and RAG chunks before they reach an LLM.*
 - **[Kanzo](https://github.com/emanuele-em/kanzo)** — *Self-hosted kanban board and MCP server in a 4.5 MB binary — humans and coding agents share the same task board, agents pick up tasks via MCP, and it runs with zero setup.* ⭐ 1.0k [Rust]
 - **[Persona](https://github.com/runtypelabs/persona)** — *Drop-in AI chat widget for websites with streaming, WebMCP page tools, voice I/O, multi-modal content, approval gates, and a plugin system — framework-agnostic TypeScript that works alongside React, Vue, or any FE stack.* ⭐ 264 [TypeScript]
+- **[sem](https://github.com/Ataraxy-Labs/sem)** — *Semantic version control built on Git — parses code with tree-sitter (28 languages), extracts functions/classes/methods as entities, and diffs at the entity level instead of lines. Four verbs for coding agents: `sem find`/`grep` (locate entities + callers/callees), `sem impact` (what does my change touch + which tests to run), `sem check` (run compiler/linter/tests, rechecking only affected entities), `sem certify` (what should a human review). Every verb takes `--json` for agent consumption. Built-in MCP server. SQLite entity cache, no background daemon. Apache-2.0* ⭐ 3.7k [Rust]
 
 ## MCP Servers & Tools
 
