@@ -162,6 +162,7 @@ This is a repo that shares a lot of the great links I have collected on how to a
 ## Browser Automation & Web Access
 
 - **[BrowserOS](https://github.com/browseros-ai/BrowserOS)** — *Open-source agentic browser combining search, browsing, and agent capabilities.*
+- **[Browser Use](https://github.com/browser-use/browser-use)** — *Stealth browser infrastructure for AI agents — 90.5% through bot walls on Stealth Bench V2, #1 of 7 cloud browsers. The model writes Python in a persistent REPL, runs it on Chrome via CDP: one persistent session, browser-harness helpers, raw CDP access. V4 architecture: model + REPL + CDP = the whole agent. Runs on any LLM, locally or on Browser Use Cloud. Includes Video Use (edit videos with coding agents) and macOS Harness (agent control of Mac apps, browsers, files). MIT* ⭐ 124.4k [Python]
 - **[CloakBrowser](https://github.com/CloakHQ/CloakBrowser)** — *Stealth Chromium and drop-in Playwright replacement with fingerprint patches.*
 - **[FSB (Full Self Browsing)](https://github.com/lakshmanturlapati/FSB)** — *DOM-first browser automation for Chrome and MCP clients.*
 - **[Kitesurf](https://blog.cloudflare.com/kitesurf/)** — *Cloudflare's agent-first browser built on Workers and V8 isolates.*
