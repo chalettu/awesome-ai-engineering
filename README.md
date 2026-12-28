@@ -136,6 +136,7 @@ This is a repo that shares a lot of the great links I have collected on how to a
 ## Agent Tools & Integrations
 
 - **[ACI](https://github.com/aipotheosis-labs/aci)** — *Tool-calling platform connecting hundreds of tools to agentic IDEs and custom agents through function calling or MCP.*
+- **[Astryx](https://github.com/meta/astryx)** — *Meta's open-source agent-ready design system — 150+ accessible React 19+ components with brand-level theming, dark mode, ready-to-ship templates, and a CLI. Grew inside Meta over 8 years, now powering 13,000+ apps. Built on StyleX but invisible to consumers — override with Tailwind, CSS modules, or plain CSS. `astryx init` saves the design guide to `AGENTS.md`/`CLAUDE.md` so coding agents build with Astryx instead of guessing. Swizzle ejects full component source into your project. MIT* ⭐ 38.1k [TypeScript]
 - **[DevOps & Security Agent Skills](https://github.com/BagelHole/DevOps-Security-Agent-Skills)** — *160+ production-ready agent skills for DevOps, security, infrastructure, and compliance — Kubernetes, Terraform, AWS/Azure/GCP, SOC2/ISO27001, and incident response.* ⭐ 41
 - **[CLI-Anything](https://github.com/HKUDS/CLI-Anything)** — *Make applications agent-native by exposing them through standardized command-line interfaces.*
 - **[Dead Simple Email](https://deadsimple.email/)** — *API-created email inboxes for agents with sending and structured reply webhooks.*
