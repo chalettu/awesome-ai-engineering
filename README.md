@@ -211,6 +211,7 @@ This is a repo that shares a lot of the great links I have collected on how to a
 - **[MockAgents](https://github.com/mockagents/mockagents)** — *Single pure-Go binary that stands in for OpenAI, Anthropic, and Google Gemini HTTP APIs, MCP servers, and A2A agents — swap your base URL, change nothing else, get deterministic responses with zero LLM calls. The key feature: produces the failures a real model won't produce on demand — hallucinations, malformed tool-call JSON, truncated streams, refusals, rate-limiting MCP peers. Scenario packs, record & replay, YAML config, MCP conformance testing. Works with official SDKs, LangChain, LlamaIndex, Vercel AI SDK. Apache-2.0* ⭐ 1 [Go]
 - **[Promptfoo](https://github.com/promptfoo/promptfoo)** — *CLI and library for evaluating and red-teaming LLM apps — test prompts, agents, and RAG with declarative configs, compare models (GPT, Claude, Gemini, DeepSeek), and integrate into CI/CD. Used by OpenAI and Anthropic.* ⭐ 25.9k [TypeScript]
 - **[Waza](https://github.com/microsoft/waza)** — *Microsoft's Go CLI and framework for evaluating agent skills — scaffold eval suites, run benchmarks, and compare results across models to measure and improve skill quality.* ⭐ 1.3k [Go]
+- **[NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi)** — *n8n connector for grouping observed agent steps into mission manifests and comparing successive runs with a local fixture.*
 
 ## Security & Red Teaming
 
